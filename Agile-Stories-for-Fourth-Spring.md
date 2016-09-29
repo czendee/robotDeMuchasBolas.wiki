@@ -16,6 +16,6 @@
 
 •As a robot constructor 
   I want to have a second Robot de MuchasBolas built using the List of Components and the Instructions
- so that I can have a second robot build by the Instructions, as rehersal
+ so that I can have a second robot build by the Instructions, as rehearsal
 
 
