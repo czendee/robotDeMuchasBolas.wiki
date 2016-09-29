@@ -1,6 +1,7 @@
 [<-Regresar](https://github.com/czendee/robotDeMuchasBolas/wiki)
 ## Spring 2
-
+     Created on Agoust 2016.
+     Updated on Sept 30 2016: all stories are completed now. See video related to this
 ### Stories
 *  As  a robot trainer  I want the ability to turn On the Robot  so that I can start working with the robot in status ON
 * As  a robot trainer  I want the robot to have the ability to turn right so that I can command the  robot to turn right
