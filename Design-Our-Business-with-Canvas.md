@@ -5,16 +5,26 @@
    Created on October 2016.
 ### CANVAS
 
-•	quiénes serán tus socios y proveedores
+•	PARTNERS: Quiénes serán tus socios y proveedores
+ 
+•	KET ACTIVITIES:
+               Como entrenar a tu Robot: 
+                          Rent Robots at venues so customers can use them and adquire skills
+                              Venues:
+                                 Spaces rented at Malls/
+                                 Venues at Public Parks in larger cities
+               Servicio Renta de Robots:  
+                          Rent Robots as service for Business and customers.
+                          Similar to Uber Model.
 
-•	qué necesidades y problemáticas de los clientes resolverá tu producto
-
-•	quiénes son tus clientes más importantes
+•	CUSTOMERS: quiénes son tus clientes más importantes
+                   
+                   qué necesidades y problemáticas de los clientes resolverá tu producto
 
 •	si cuentas con los derechos de marca y patente de tu idea
 
-•	qué recursos requerirás para desarrollar y entregar tus productos y servicios
+•	KEY RESOURCES:qué recursos requerirás para desarrollar y entregar tus productos y servicios
 
-•	cuáles serán los costos variables y fijos más importantes de tu modelo de negocio
+•	COSTS: cuáles serán los costos variables y fijos más importantes de tu modelo de negocio
 
-•	cuáles serán tus fuentes de ingresos
+•	REVENUE:cuáles serán tus fuentes de ingresos
