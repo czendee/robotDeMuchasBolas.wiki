@@ -3,7 +3,7 @@
 ## Design
 
    Created on October 2016.
-### Stories
+### CANVAS
 
 •	quiénes serán tus socios y proveedores
 
