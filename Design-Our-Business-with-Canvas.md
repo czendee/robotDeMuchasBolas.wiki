@@ -8,12 +8,12 @@
 •	PARTNERS: Quiénes serán tus socios y proveedores
  
 •	KET ACTIVITIES:
-               Como entrenar a tu Robot: 
+              •	 Como entrenar a tu Robot: 
                           Rent Robots at venues so customers can use them and adquire skills
                               Venues:
                                  Spaces rented at Malls/
                                  Venues at Public Parks in larger cities
-               Servicio Renta de Robots:  
+              •	 Servicio Renta de Robots:  
                           Rent Robots as service for Business and customers.
                           Similar to Uber Model.
 
