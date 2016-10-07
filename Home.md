@@ -9,3 +9,6 @@ Welcome to the robotDeMuchasBolas wiki!
 
 ## Modelo CANVAS !
 * Design our Business Model  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Design-Our-Business-with-Canvas)
+
+## Features for the Future  !
+* Features and Notes for next Interaction [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Features-for-the-Future)
