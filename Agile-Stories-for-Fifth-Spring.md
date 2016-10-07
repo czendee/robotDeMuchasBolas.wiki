@@ -18,6 +18,7 @@
   so that I can put into that Head Platform  external structure the components:
 
     Add-Ons
+
        - to carry a camera on top of the robot
  
       - to carry stuff
