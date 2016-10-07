@@ -5,3 +5,6 @@ Welcome to the robotDeMuchasBolas wiki!
 * Spring 2 - Stories  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Agile-Stories-for-Second-Spring)
 * Spring 3 - Stories  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Agile-Stories-for-Third-Spring)
 * Spring 4 - Stories  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Agile-Stories-for-Fourth-Spring)
+
+## Modelo CANVAS !
+* Design our Business Model  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Design-Our-Business-with-Canvas)
