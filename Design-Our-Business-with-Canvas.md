@@ -4,11 +4,6 @@
 
    Created on October 2016.
 ### Stories
-•As a robot constructor 
-  I want to have the robot MuchasBolas diagrams 
- so that I can use the diagrams to integrate the documnetation
-
-•As
 
 •	quiénes serán tus socios y proveedores
 
