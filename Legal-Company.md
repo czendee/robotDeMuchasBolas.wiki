@@ -6,3 +6,8 @@ Sociedad por Acciones Simplificada
 
 
 Secretaria de Economia
+
+
+Asociación de Emprendedores de México (Asem).
+
+Instituto Nacional del Emprendedor (Inadem)
