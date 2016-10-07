@@ -17,7 +17,8 @@
   I want to have an Robot Head Platform structure to contain different devices for the Robot
   so that I can put into that Head Platform  external structure the components:
 
-     - to carry a camera on top of the robot
+    Add-Ons
+       - to carry a camera on top of the robot
  
       - to carry stuff
 
