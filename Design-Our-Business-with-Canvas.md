@@ -30,7 +30,8 @@
               Business owners that require to rent robots for 
               Marketing activities, 
               Serving tables, 
-              Add value to Customer Experience having a Robot at their facilities to allow customers 
+              Add value to Customer Experience having a Robot at their facilities 
+                     Allow customers to use them      
 
        Qué necesidades y problemáticas de los clientes resolverá tu producto
 
