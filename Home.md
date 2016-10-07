@@ -12,3 +12,6 @@ Welcome to the robotDeMuchasBolas wiki!
 
 ## Features for the Future  !
 * Features and Notes for next Interaction [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Features-for-the-Future)
+
+## Company Legal Entity  !
+* Company Legal fundation and proceses [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Legal-Company)
