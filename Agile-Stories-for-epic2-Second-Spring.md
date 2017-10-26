@@ -6,27 +6,39 @@
 
 mobile app - User Controlling Remotely
 
-•As a robot owner 
-  I want to use a mobile app installed in my android cellphone
- so that me/someone else  can control my robot by commands send remotely/internet trough a Remote User App
-
-•As a robot owner 
-  I want to use a mobile app installed in my android cellphone
- so that I can add my robot configuration in a screens and store the robot data in the Internet based storage (Cloud)
-
-•As a robot owner 
+•As a Remote Robot User 
   I want my login userId to be validated in an internet based storage (Cloud) list of valid users
  so that my userId can be validated through the web using my mobile app anywhere with an internet conection
 
-•As a robot owner 
+•As a Remote Robot User 
+  I want to use a mobile app installed in my android cellphone
+ so that I see all the robots available to be controlled remotely in a map
+
+•As a Remote Robot User 
+  I want to use a mobile app installed in my android cellphone
+ so that I select one of the robots available to be controlled remotely in a map, to see the details of the Robot
+
+•As a Remote Robot User 
+  I want to use a mobile app installed in my android cellphone
+ so that I select one AVAILABLE robot to be controlled remotely in a map
+
+•As a Remote Robot User 
+  I want to use a mobile app installed in my android cellphone
+ so that I see the Floating Buttons for Controls of the AVAILABLE robot, and use the current App with an image of the robot controlled remotely in a map
+
+•As a Remote Robot User 
+  I want to use a mobile app installed in my android cellphone
+ so that I see the Floating Buttons for Controls of the AVAILABLE robot, and use those Control Buttons over the screen of a (Periscope) live video streaming App
+
+•As a Remote Robot User 
+  I want to use a mobile app installed in my android cellphone
+ so that I  can click on the Control Buttons to send commands to the Cloud to be executed  remotely/internet in the Locally Control App
+
+•As a Remote Robot User
+  I want to use a mobile app installed in my android cellphone
+ so that I can use a robot remotelly and log in the Cloud the actions/commands
+
+•As a Remote Robot User 
   I want to see the main screen after login validation process
- so that I can use screens to set add a robot data, wifi host, control the robot locally, and see historial of past sessions of me using the robot, allow remotely using the robot.
+ so that I can use screens to set a user account, map to select robots, control the robot remotelly, and see historial of past sessions of me using the robot.
 
-
-•As a robot owner 
-  I want to be able to click on a tab for setting WIFI host information
- so that I can use the fucntionality in the Wifi host screen
-
-•As a robot owner 
-  I want to be able to click on a tab for controlling the robot locally
- so that I can use the functionality in the Control Robot Locally screen
