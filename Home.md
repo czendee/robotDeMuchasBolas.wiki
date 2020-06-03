@@ -11,6 +11,9 @@ Welcome to the robotDeMuchasBolas wiki!
 ## Epic 2: control robots remotely
 * Spring 1 - Stories  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Agile-Stories-for-epic2-First-Spring)
 * Spring 2 - Stories  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Agile-Stories-for-epic2-Second-Spring)
+## Epic 3: design tasks for the Robots
+* Spring 1 - Stories  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Agile-Stories-for-epic3-01Spring)
+* Spring 2 - Stories  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Agile-Stories-for-epic3-02Spring)
 
 ## Modelo CANVAS !
 * Design our Business Model  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Design-Our-Business-with-Canvas)
