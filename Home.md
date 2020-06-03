@@ -16,7 +16,8 @@ Welcome to the robotDeMuchasBolas wiki!
 * Spring 2 - Stories  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Agile-Stories-for-epic3-Spring-02)
 * Spring 3 - Stories  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Agile-Stories-for-epic3-Spring-03)
 * Spring 4 - Stories  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Agile-Stories-for-epic3-Spring-04)
-* Spring 5 - Stories  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Agile-Stories-for-epic3--Spring-06)
+* Spring 5 - Stories  Add Mantto [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Agile-Stories-for-epic3-Spring-05)
+* Spring 6 - Stories  Granja [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Agile-Stories-for-epic3--Spring-06)
 ## Modelo CANVAS !
 * Design our Business Model  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Design-Our-Business-with-Canvas)
 
